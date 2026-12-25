@@ -1,6 +1,7 @@
 # Pavan Baloo
 member of product staff at [Arena](arena.ai) working on frontier model evaluations and our API. previously at [Reddit](reddit.com) working on ML content understanding, contribution, and 0->1 AI-powered consumer experiences.
 
+i also built [pi-setup](https://github.com/balooop/pi-setup), my personal setup for the pi coding agent with custom terminal themes, tool rendering, and multi-model workflows.
 
 this git also has some projects from college:
 - [RISC-V processor](https://github.com/balooop/riscv-processor) · A five-stage RV32I pipeline in SystemVerilog, with branch prediction and an 8-way l2 cache
